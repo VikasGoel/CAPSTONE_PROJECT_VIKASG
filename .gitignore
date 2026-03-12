@@ -1,0 +1,24 @@
+# Environment
+.env
+*.env
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Runtime data (rebuilt on each run)
+uploads/
+vectorstore/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+
+# VS Code
+.vscode/
+
+# macOS
+.DS_Store
